@@ -1,0 +1,48 @@
+body {
+    justify-content: center;
+    display: flex;
+    background: linear-gradient(to top, #33ccff 0%, #ff99cc 100%)fixed;
+}
+
+h2 {
+    text-align: center;
+}
+
+.container {
+    padding-top: 5px;
+    margin-top: 10px;
+    text-align: center;
+    height: 300px;
+    width: 350px;
+    background-color: rgba(255, 255, 255, 0.7);
+    border-radius: 8px;
+}
+
+input[type="text"], input[type="email"] {
+    width: 250px;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.8);
+    background: rgba(255,255,255,0.8);
+    backdrop-filter: blur(10px);
+    color: black;
+    outline: none;
+    border-bottom: 2px solid #33ccff ;
+}
+.btn {
+    width: 100px;
+    padding: 6px;
+    border-radius: 5px;
+    border: none;
+    font-weight: bold;
+    color: black;
+    background: #02b6f2;
+}
+.btn:hover {
+    background: #03b9f5;
+
+}
+
+a {
+    text-decoration: none;
+}
